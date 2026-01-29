@@ -104,6 +104,16 @@ body.loaded .intro-loader {
   font-weight: 800;
   font-size: 1.25rem;
   letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(8, 14, 36, 0.45);
 }
 
 .nav {
